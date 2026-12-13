@@ -22,7 +22,8 @@ I also bring industry experience from two roles. As an ADAS Planning & Control E
 
 - **2026** — Our paper has been accepted for presentation at the **TRB 106th Annual Meeting**, January 10–14, 2027, in Washington, DC. The presentation is scheduled for the session *Driving Behavior, Roadway Design, and Vulnerable Road User Interactions* on January 13, 8:00–9:45 AM.
 - **2026** — One paper published in *IEEE Transactions on Knowledge and Data Engineering*
-- **2025** — Two papers published in *Transportation Research Record*
+- **2026** — One paper published in *Transportation Research Record*
+- **2025** — One paper published in *Transportation Research Record*
 - **2024** — Paper published at MLCCIM 2024
 
 <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=sEgfYxMGBPHFxv1qLEpkFuwh_XG5F5ZXlXopke_OfpQ&cl=ffffff&w=a"></script>
