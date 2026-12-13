@@ -5,6 +5,19 @@ permalink: /projects/
 author_profile: true
 ---
 
+<style>
+  .project-media {
+    display: block;
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto 1rem;
+    aspect-ratio: 16 / 9;
+  }
+  @media (min-width: 768px) {
+    .project-media { width: 74%; }
+  }
+</style>
+
 ## ACC 2026 Quanser Self-Driving Car Competition
 
 *American Control Conference · New Orleans, LA · 2026*
@@ -12,7 +25,7 @@ author_profile: true
 **Team:** LSU Raising Tigers
 
 {% assign video = '/files/ACC_2026_Highlights.mp4' | relative_url %}
-<video controls playsinline preload="metadata" aria-label="ACC 2026 team highlights" style="display: block; width: 100%; aspect-ratio: 16/9;">
+<video class="project-media" controls playsinline preload="metadata" aria-label="ACC 2026 team highlights">
   <source src="{{ video }}" type="video/mp4">
   <a href="{{ video }}">Watch the highlights (6:16)</a>
 </video>
@@ -21,10 +34,9 @@ Footage by Quanser · [Watch the full recording on LinkedIn](https://www.linkedi
 
 ## Automatic Parking Assist (APA)
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 1rem;">
-  {% include project-video.html name="apa-1" label="Automatic Parking Assist demo 1" %}
-  {% include project-video.html name="apa-2" label="Automatic Parking Assist demo 2" %}
-</div>
+{% include project-video.html name="apa-1" label="Automatic Parking Assist demo 1" %}
+
+{% include project-video.html name="apa-2" label="Automatic Parking Assist demo 2" %}
 
 ## Driving Academy “Back to Origin” Path Planning
 
@@ -35,7 +47,7 @@ Footage by Quanser · [Watch the full recording on LinkedIn](https://www.linkedi
 Our team evaluated our corridor-based motion planning algorithm on a Quanser QCar. The first plot shows the planned maneuver on the indoor course pictured below. The second shows a parking maneuver in a different room layout.
 
 <a href="{{ '/images/qcar_indoor_test_setting.jpg' | relative_url }}">
-  <img src="{{ '/images/qcar_indoor_test_setting.jpg' | relative_url }}" alt="Quanser QCar on the indoor test course with barriers and marked parking spaces" loading="lazy" style="display: block; width: 100%;">
+  <img class="project-media" src="{{ '/images/qcar_indoor_test_setting.jpg' | relative_url }}" alt="Quanser QCar on the indoor test course with barriers and marked parking spaces" loading="lazy">
 </a>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1rem; margin-top: 1rem;">

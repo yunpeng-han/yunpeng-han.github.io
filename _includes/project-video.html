@@ -1,5 +1,5 @@
 {% assign demo_url = '/files/' | append: include.name | append: '.mp4' | relative_url %}
-<video controls playsinline preload="none" aria-label="{{ include.label }}" poster="{{ '/images/' | append: include.name | append: '.jpg' | relative_url }}" style="display: block; width: 100%; aspect-ratio: 16/9;">
+<video class="project-media" controls playsinline preload="none" aria-label="{{ include.label }}" poster="{{ '/images/' | append: include.name | append: '.jpg' | relative_url }}">
   <source src="{{ demo_url }}" type="video/mp4">
   <a href="{{ demo_url }}">Watch {{ include.label }}</a>
 </video>

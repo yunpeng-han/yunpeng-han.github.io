@@ -7,6 +7,12 @@ redirect_from:
   - /about.html
 ---
 
+<style>
+  .internship-notice { color: #b4232c; }
+  html[data-theme="dark"] .internship-notice { color: #ff9198; }
+</style>
+<p class="internship-notice"><strong>Seeking a Summer 2027 internship in motion planning and control.</strong></p>
+
 I am a Ph.D. Candidate in Electrical Engineering at Louisiana State University (expected 2027), working in the areas of **Motion Planning & Control** and **Reinforcement Learning**. My research focuses on developing motion planning and control algorithms for autonomous vehicles, spanning path generation, trajectory optimization, and motion control through both optimization-based and learning-based approaches.
 
 Before joining LSU, I earned my M.S. in Mechanical Engineering from the Florida Institute of Technology (2019), and both my M.E. and B.E. from Shijiazhuang Tiedao University, China (2020, 2016).
