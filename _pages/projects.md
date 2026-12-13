@@ -16,9 +16,36 @@ author_profile: true
   @media (min-width: 768px) {
     .project-media { width: 74%; }
   }
+  .project-tag {
+    display: inline-block;
+    padding: 0.15em 0.55em;
+    border: 1px solid currentColor;
+    border-radius: 0.4em;
+    font-size: 0.55em;
+    font-weight: 600;
+    vertical-align: middle;
+  }
 </style>
 
-## ACC 2026 Quanser Self-Driving Car Competition
+## Automatic Parking Assist (APA) <span class="project-tag">Industry</span>
+
+**My Contribution:** Developed an optimization-based parallel parking planner with adaptive boundary tuning.
+
+**Results:** Achieved a **90%+ path-generation success rate** across **300+ real-vehicle test cases**.
+
+{% include project-video.html name="apa-1" label="Automatic Parking Assist demo 1" %}
+
+{% include project-video.html name="apa-2" label="Automatic Parking Assist demo 2" %}
+
+## Driving Academy “Back to Origin” Path Planning <span class="project-tag">Industry</span>
+
+**My Contribution:** Developed a real-time planner for collision-free returns from any feasible pose to the vehicle’s starting pose in corridors under 8.5 m wide.
+
+**Results:** Reduced planning time by **85%** compared with Hybrid A* combined with Reeds–Shepp curves.
+
+{% include project-video.html name="back-to-origin" label="Driving Academy Back to Origin path planning" %}
+
+## ACC 2026 Quanser Self-Driving Car Competition <span class="project-tag">Competition</span>
 
 *American Control Conference · New Orleans, LA · 2026*
 
@@ -34,23 +61,11 @@ author_profile: true
 
 Footage by Quanser · [Watch the full recording on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7465777476229697537/)
 
-## Automatic Parking Assist (APA)
-
-**My Contribution:** Developed an optimization-based parallel parking planner with adaptive boundary tuning.
-
-{% include project-video.html name="apa-1" label="Automatic Parking Assist demo 1" %}
-
-{% include project-video.html name="apa-2" label="Automatic Parking Assist demo 2" %}
-
-## Driving Academy “Back to Origin” Path Planning
-
-**My Contribution:** Developed a real-time planner for collision-free returns from any feasible pose to the vehicle’s starting pose in corridors under 8.5 m wide.
-
-{% include project-video.html name="back-to-origin" label="Driving Academy Back to Origin path planning" %}
-
-## Optimal Trajectory Planning for Autonomous Vehicles in Open Space
+## Optimal Trajectory Planning for Autonomous Vehicles in Open Space <span class="project-tag">Research</span>
 
 **My Contribution:** Refined corridor-based trajectory planning for tight maneuvers in constrained open spaces.
+
+**Results:** Across **635 benchmark cases**, our AL-STC planner achieved a **92.6% success rate**, compared with **73.5%** for the best of four baseline planners.
 
 Our team evaluated the method on a Quanser QCar in our control lab at LSU. The first plot shows the planned maneuver on the indoor course pictured below. The second shows a parking maneuver in a different room layout.
 

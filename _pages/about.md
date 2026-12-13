@@ -13,23 +13,34 @@ redirect_from:
 </style>
 <p class="internship-notice"><strong>Open to Summer 2027 internships and full-time roles after graduation in motion planning and control.</strong></p>
 
-I am a Ph.D. Candidate in Electrical Engineering at Louisiana State University (expected 2027), working in the areas of **Motion Planning & Control** and **Reinforcement Learning**. My research focuses on developing motion planning and control algorithms for autonomous vehicles, spanning path generation, trajectory optimization, and motion control through both optimization-based and learning-based approaches.
+I am a Ph.D. candidate in Electrical Engineering at **Louisiana State University**, specializing in **motion planning, trajectory optimization, and vehicle control** for autonomous driving. I expect to graduate in December 2027.
 
-Before joining LSU, I earned my M.S. in Mechanical Engineering from the Florida Institute of Technology (2019), and both my M.E. and B.E. from Shijiazhuang Tiedao University, China (2020, 2016).
+Previously, I worked as an ADAS Planning & Control Engineer at **DESAY SV Automotive**, where I developed motion planning and control algorithms for automated parking systems deployed in production vehicles. I also worked on motion control and embedded systems for mobile robots at **Zhejiang Dali Technology**.
 
-I also bring industry experience from two roles. As an ADAS Planning & Control Engineer at **DESAY SV Automotive** (2022–2023), I developed motion planning and control algorithms for Automatic Parking Systems deployed in production vehicles. Earlier, as an Embedded Software Engineer at **Zhejiang Dali Technology Co., Ltd.** (2020–2021), I worked on motion control and embedded systems for mobile robots.
+My research combines optimization and learning to plan collision-free trajectories in real time in constrained environments.
 
 ## Research Interests
 
 - **Optimization-based trajectory planning**: OCP/NLP formulations, collision-avoidance reformulations (OBCA, corridor-based), warm-starting strategies
 - **Learning-augmented planning**: reinforcement learning as a complement to optimization-based methods
 
+## Technical Skills
+
+| Category | Skills |
+| --- | --- |
+| Programming | C/C++, Python, MATLAB |
+| Motion Planning | Hybrid A\*, RRT\*, Frenet-frame planning, DP, QP |
+| Optimization | NLP, Optimal Control, AMPL, CasADi, IPOPT |
+| Vehicle Modeling | Kinematic and dynamic bicycle models |
+| Vehicle Control | MPC, LQR, PID |
+| Robotics & Simulation | ROS 2, CARLA, CarSim, Simulink |
+| Validation | MIL, HIL, Real-Vehicle Testing |
+
 ## News
 
-- **2026** — Our paper has been accepted for presentation at the **TRB 106th Annual Meeting**, January 10–14, 2027, in Washington, DC. The presentation is scheduled for the session *Driving Behavior, Roadway Design, and Vulnerable Road User Interactions* on January 13, 8:00–9:45 AM.
-- **2026** — One paper published in *IEEE Transactions on Knowledge and Data Engineering*
-- **2026** — One paper published in *Transportation Research Record*
-- **2025** — One paper published in *Transportation Research Record*
-- **2024** — Paper published at MLCCIM 2024
+- **2026** — Our paper was accepted for presentation at the 2027 TRB Annual Meeting in Washington, DC.
+- **2026** — I competed in the ACC 2026 Quanser Self-Driving Car Competition with LSU Raising Tigers.
+- **2026** — We published one paper in *IEEE TKDE* and one in *Transportation Research Record*.
+- **2025** — We published one paper in *Transportation Research Record*.
 
 <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=sEgfYxMGBPHFxv1qLEpkFuwh_XG5F5ZXlXopke_OfpQ&cl=ffffff&w=a"></script>
