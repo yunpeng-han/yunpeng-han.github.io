@@ -1,6 +1,7 @@
 ---
 title: "Transferring Household Evacuation Choice Behavioral Models to Create a Digital Twin for Future Storm Responses: Opportunities and Challenges"
 collection: publications
+link: "https://journals.sagepub.com/doi/10.1177/03611981251372094"
 category: manuscripts
 permalink: /publication/2025-trr-household-evacuation
 date: 2025-01-02

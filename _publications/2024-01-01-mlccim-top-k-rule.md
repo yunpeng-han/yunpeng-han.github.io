@@ -1,6 +1,7 @@
 ---
 title: "Data Quality-Driven Top-k Rule Discovery"
 collection: publications
+link: "https://link.springer.com/chapter/10.1007/978-981-96-1698-5_3"
 category: conferences
 permalink: /publication/2024-mlccim-top-k-rule
 date: 2024-01-01
