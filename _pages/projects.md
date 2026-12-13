@@ -30,9 +30,9 @@ Footage by Quanser · [Watch the full recording on LinkedIn](https://www.linkedi
 
 {% include project-video.html name="back-to-origin" label="Driving Academy Back to Origin path planning" %}
 
-## Optimal Trajectory Planning for Autonomous Parking
+## Optimal Trajectory Planning for Autonomous Vehicles in Open Space
 
-I tested my corridor-based motion planning algorithm on a Quanser QCar. The first plot shows the planned maneuver on the indoor course pictured below. The second shows a parking maneuver in a different room layout.
+Our team evaluated our corridor-based motion planning algorithm on a Quanser QCar. The first plot shows the planned maneuver on the indoor course pictured below. The second shows a parking maneuver in a different room layout.
 
 <a href="{{ '/images/qcar_indoor_test_setting.jpg' | relative_url }}">
   <img src="{{ '/images/qcar_indoor_test_setting.jpg' | relative_url }}" alt="Quanser QCar on the indoor test course with barriers and marked parking spaces" loading="lazy" style="display: block; width: 100%;">
