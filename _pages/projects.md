@@ -5,7 +5,7 @@ permalink: /projects/
 author_profile: true
 ---
 
-## ACC 2026 Self-Driving Car Competition
+## ACC 2026 Quanser Self-Driving Car Competition
 
 *American Control Conference · New Orleans, LA · 2026*
 
