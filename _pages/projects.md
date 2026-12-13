@@ -24,6 +24,8 @@ author_profile: true
 
 **Team:** LSU Raising Tigers
 
+**My Contribution:** Developed a Frenet-frame QP local planner and a DP–QP detour planner for collision avoidance.
+
 {% assign video = '/files/ACC_2026_Highlights.mp4' | relative_url %}
 <video class="project-media" controls playsinline preload="metadata" aria-label="ACC 2026 team highlights">
   <source src="{{ video }}" type="video/mp4">
@@ -34,17 +36,23 @@ Footage by Quanser · [Watch the full recording on LinkedIn](https://www.linkedi
 
 ## Automatic Parking Assist (APA)
 
+**My Contribution:** Developed an optimization-based parallel parking planner with adaptive boundary tuning.
+
 {% include project-video.html name="apa-1" label="Automatic Parking Assist demo 1" %}
 
 {% include project-video.html name="apa-2" label="Automatic Parking Assist demo 2" %}
 
 ## Driving Academy “Back to Origin” Path Planning
 
+**My Contribution:** Developed a real-time planner for collision-free returns from any feasible pose to the vehicle’s starting pose in corridors under 8.5 m wide.
+
 {% include project-video.html name="back-to-origin" label="Driving Academy Back to Origin path planning" %}
 
 ## Optimal Trajectory Planning for Autonomous Vehicles in Open Space
 
-Our team evaluated our corridor-based motion planning algorithm on a Quanser QCar. The first plot shows the planned maneuver on the indoor course pictured below. The second shows a parking maneuver in a different room layout.
+**My Contribution:** Refined corridor-based trajectory planning for tight maneuvers in constrained open spaces.
+
+Our team evaluated the method on a Quanser QCar in our control lab at LSU. The first plot shows the planned maneuver on the indoor course pictured below. The second shows a parking maneuver in a different room layout.
 
 <a href="{{ '/images/qcar_indoor_test_setting.jpg' | relative_url }}">
   <img class="project-media" src="{{ '/images/qcar_indoor_test_setting.jpg' | relative_url }}" alt="Quanser QCar on the indoor test course with barriers and marked parking spaces" loading="lazy">
