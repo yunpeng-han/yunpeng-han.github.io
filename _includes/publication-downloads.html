@@ -1,0 +1,13 @@
+{% if include.item.paperurl or include.item.slidesurl or include.item.bibtexurl %}
+  <p>
+    {% if include.item.paperurl %}<a href="{{ include.item.paperurl }}">Download Paper</a>{% endif %}
+    {% if include.item.slidesurl %}
+      {% if include.item.paperurl %} | {% endif %}
+      <a href="{{ include.item.slidesurl }}">Download Slides</a>
+    {% endif %}
+    {% if include.item.bibtexurl %}
+      {% if include.item.paperurl or include.item.slidesurl %} | {% endif %}
+      <a href="{{ include.item.bibtexurl }}">Download BibTeX</a>
+    {% endif %}
+  </p>
+{% endif %}
