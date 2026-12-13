@@ -5,21 +5,16 @@ permalink: /projects/
 author_profile: true
 ---
 
-{% include base_path %}
+## ACC 2026 Self-Driving Car Competition
 
-Reinforcement Learning Based Motion Planning: Lane Change
-======
-*March 2025 – May 2025*
+*American Control Conference · New Orleans, LA · 2026*
 
-* Developed a reinforcement learning-based motion planning framework for autonomous vehicle lane changes using the CARLA simulator.
-* Designed an end-to-end vision-based motion planning system that maps raw RGB camera inputs directly to acceleration and steering commands, enabling real-time navigation in dynamic traffic scenarios.
-* Trained collision-avoidance policies across varying speeds with Proximal Policy Optimization (PPO).
-* Conducted extensive simulation testing to validate the safety and reliability of lane-change maneuvers.
+**Team:** LSU Raising Tigers
 
-Optimal Trajectory Planning for Autonomous Parking
-======
-*2024*
+{% assign video = '/files/ACC_2026_Highlights.mp4' | relative_url %}
+<video controls playsinline preload="metadata" aria-label="ACC 2026 team highlights" style="display: block; width: 100%; aspect-ratio: 16/9;">
+  <source src="{{ video }}" type="video/mp4">
+  <a href="{{ video }}">Watch the highlights (6:16)</a>
+</video>
 
-* Proposed a coupled bi-stage trajectory planner in cluttered, unstructured environments, combining RRT\* with Reeds–Shepp curves and cubic-spline smoothing to generate feasible initial paths for optimal control.
-* Formulated exact-geometry collision-avoidance constraints via dual convex reformulation and obstacle reduction, and implemented the resulting nonlinear program in CasADi/IPOPT for real-time–feasible optimization.
-* Validated the method in 100 tight-space parking/exit scenarios, achieving smooth, comfort-aware trajectories and reducing computation time by up to ~90% compared with single-stage optimal-control baselines.
+Footage by Quanser · [Watch the full recording on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7465777476229697537/)
